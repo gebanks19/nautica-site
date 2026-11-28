@@ -20,6 +20,7 @@ requested from another domain.
 | `/easy-days/privacy/` | Privacy policy | From easy-days `docs/RELEASE.md` (reviewed) |
 | `/easy-days/terms/` | Terms of service | New, adapted from Ludo Reign's terms; approved by Glen on 7 November 2026 |
 | `/fresh-quotes/privacy/` | Privacy policy | New, from fresh-quotes brief `FRESH_QUOTES_001` (B1); built like Easy Days' |
+| `/pearlwake/privacy/` | Privacy policy | New, from pearlwake `docs/21d-release-readiness.md` §7; built like Easy Days' |
 | `/404.html` | Page not found | New |
 
 Copied pages are word for word. The only changes are email addresses
